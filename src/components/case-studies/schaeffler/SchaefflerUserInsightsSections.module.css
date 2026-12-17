@@ -1,0 +1,431 @@
+.section {
+  padding-inline: var(--px);
+  background: #fff;
+}
+
+.section:focus {
+  outline: none;
+}
+
+.section:focus-visible h2 {
+  outline: 2px solid #008c40;
+  outline-offset: 8px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1640px;
+  margin-inline: auto;
+}
+
+.userSection {
+  /* The preceding design challenge already contributes 48px (28px on mobile). */
+  padding-top: clamp(32px, 3vw, 52px);
+}
+
+.insightsSection {
+  padding-block: clamp(80px, 6vw, 100px);
+}
+
+.sectionHeadline {
+  margin-top: clamp(40px, 3vw, 48px);
+  color: #141b27;
+  font-size: clamp(48px, 3.4vw, 56px);
+  font-weight: 580;
+  letter-spacing: -0.065em;
+  line-height: 1.05;
+}
+
+.sectionHeadline span {
+  display: block;
+}
+
+.mutedLine {
+  color: #9699a1;
+}
+
+.sectionIntro {
+  max-width: 1120px;
+  margin-top: 22px;
+  color: #5f6974;
+  font-size: clamp(16px, 1.05vw, 18px);
+  letter-spacing: -0.012em;
+  line-height: 1.6;
+}
+
+.sectionIntro p + p {
+  margin-top: 10px;
+}
+
+.personaFigure {
+  margin: 36px 0 0;
+}
+
+.persona {
+  display: grid;
+  grid-template-columns: minmax(0, 20fr) minmax(0, 30fr) minmax(0, 50fr);
+  align-items: center;
+  gap: clamp(24px, 2vw, 32px);
+  padding: clamp(24px, 2vw, 32px);
+  border-radius: 20px;
+  background: linear-gradient(115deg, #edf5ef, #f4f9f5 47%, #e7f2eb);
+}
+
+.portrait {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #d9e6dd;
+}
+
+.portraitImage {
+  object-fit: cover;
+}
+
+.avatar,
+.avatar svg,
+.svgIllustration,
+.svgIllustration svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.personaBio,
+.personaCategories,
+.personaCategory,
+.insightContent,
+.opportunity {
+  min-width: 0;
+}
+
+.eyebrow {
+  color: #008c40;
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.07em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.personaBio h3 {
+  margin-top: 12px;
+  color: #141b27;
+  font-size: clamp(36px, 2.6vw, 40px);
+  font-weight: 650;
+  letter-spacing: -0.06em;
+  line-height: 1.1;
+}
+
+.designation {
+  margin-top: 9px;
+  color: #141b27;
+  font-size: clamp(18px, 1.25vw, 20px);
+  font-weight: 620;
+  letter-spacing: -0.035em;
+  line-height: 1.3;
+}
+
+.domain {
+  margin-top: 6px;
+  color: #5f6974;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.personaDescription {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #cddfd2;
+  color: #47564e;
+  font-size: 15px;
+  letter-spacing: -0.012em;
+  line-height: 1.6;
+}
+
+.personaCategories {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-self: stretch;
+  align-content: center;
+  column-gap: 24px;
+  row-gap: 20px;
+  padding-left: clamp(24px, 2vw, 32px);
+  border-left: 1px solid #cddfd2;
+}
+
+.personaCategory:nth-child(n + 3) {
+  padding-top: 18px;
+  border-top: 1px solid #cddfd2;
+}
+
+.categoryHeading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.categoryIcon {
+  display: inline-flex;
+  flex: 0 0 26px;
+  color: #008c40;
+}
+
+.categoryIcon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.categoryHeading h4 {
+  color: #141b27;
+  font-size: clamp(18px, 1.25vw, 20px);
+  font-weight: 650;
+  letter-spacing: -0.04em;
+  line-height: 1.3;
+}
+
+.personaCategory ul {
+  display: grid;
+  gap: 5px;
+  margin: 10px 0 0;
+  padding-left: 30px;
+  color: #37483e;
+  font-size: 14px;
+  letter-spacing: -0.012em;
+  line-height: 1.5;
+  list-style: disc;
+}
+
+.personaCategory li {
+  padding-left: 2px;
+}
+
+.personaCategory li::marker {
+  color: #008c40;
+}
+
+.personaCaption {
+  margin-top: 10px;
+  color: #717b76;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.insights {
+  margin-top: 44px;
+}
+
+.insightRow {
+  display: grid;
+  grid-template-columns: minmax(0, 20fr) minmax(0, 50fr) minmax(0, 30fr);
+  align-items: center;
+  gap: clamp(24px, 2vw, 32px);
+  padding-block: 22px;
+}
+
+.insightRow:first-child {
+  padding-top: 0;
+}
+
+.insightRow + .insightRow {
+  border-top: 1px solid #e2e5e9;
+}
+
+.insightRow:last-child {
+  padding-bottom: 0;
+}
+
+.insightVisual {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  overflow: hidden;
+  border-radius: 15px;
+  background: radial-gradient(ellipse at 50% 25%, #f7fcf9, #e4f1e8);
+}
+
+.insightVisual[data-tone="clarification"] {
+  background: radial-gradient(ellipse at 50% 25%, #f7fbff, #e7eff8);
+}
+
+.insightVisual[data-tone="transparency"] {
+  background: radial-gradient(ellipse at 50% 25%, #faf8ff, #ede8f6);
+}
+
+.insightVisual[data-tone="trust"] {
+  background: radial-gradient(ellipse at 50% 25%, #fefcf7, #f5efe5);
+}
+
+.insightVisual[data-tone="human-agency"] {
+  background: radial-gradient(ellipse at 50% 25%, #f7fcf8, #e3f2e8);
+}
+
+.insightImage {
+  object-fit: contain;
+}
+
+.insightContent h3 {
+  margin-top: 6px;
+  color: #141b27;
+  font-size: clamp(20px, 1.5vw, 24px);
+  font-weight: 650;
+  letter-spacing: -0.04em;
+  line-height: 1.25;
+}
+
+.insightDescription {
+  max-width: 720px;
+  margin-top: 8px;
+  color: #5f6974;
+  font-size: clamp(15px, 1vw, 16px);
+  letter-spacing: -0.012em;
+  line-height: 1.6;
+}
+
+.opportunity {
+  padding-block: 4px;
+  padding-left: clamp(24px, 2vw, 32px);
+  border-left: 1px solid #b8d6c2;
+}
+
+.opportunityLabel {
+  color: #75808a;
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.07em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.opportunityStatement {
+  max-width: 330px;
+  margin-top: 8px;
+  color: #008c40;
+  font-size: clamp(17px, 1.2vw, 18px);
+  font-weight: 580;
+  letter-spacing: -0.025em;
+  line-height: 1.4;
+}
+
+@media (max-width: 1150px) {
+  .persona {
+    grid-template-columns: minmax(160px, 0.65fr) minmax(0, 1.75fr);
+    gap: 28px;
+  }
+
+  .portrait {
+    max-width: 240px;
+  }
+
+  .personaCategories {
+    grid-column: 1 / -1;
+    gap: 20px 32px;
+    padding-top: 24px;
+    padding-left: 0;
+    border-top: 1px solid #cddfd2;
+    border-left: 0;
+  }
+
+  .insightRow {
+    grid-template-columns: minmax(0, 19fr) minmax(0, 49fr) minmax(0, 32fr);
+    gap: 24px;
+  }
+
+  .opportunity {
+    padding-left: 24px;
+  }
+}
+
+@media (max-width: 700px) {
+  .userSection {
+    padding-top: 44px;
+  }
+
+  .insightsSection {
+    padding-top: 72px;
+  }
+
+  .sectionHeadline {
+    margin-top: 40px;
+    font-size: clamp(36px, 8.4vw, 48px);
+    line-height: 1.1;
+  }
+
+  .sectionIntro {
+    margin-top: 20px;
+  }
+
+  .personaFigure {
+    margin-top: 32px;
+  }
+
+  .insights {
+    margin-top: 36px;
+  }
+
+  .insightRow {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding-block: 28px;
+  }
+
+  .insightVisual {
+    width: min(100%, 360px);
+  }
+
+  .insightContent h3 {
+    font-size: 23px;
+  }
+
+  .insightDescription {
+    font-size: 16px;
+  }
+
+  .opportunity {
+    padding: 16px 0 0;
+    border-top: 1px solid #cddfd2;
+    border-left: 0;
+  }
+
+  .opportunityStatement {
+    max-width: 100%;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 650px) {
+  .persona {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 24px;
+    border-radius: 18px;
+  }
+
+  .portrait {
+    max-width: 220px;
+  }
+
+  .personaCategories {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .personaCategory + .personaCategory {
+    padding-top: 18px;
+    border-top: 1px solid #cddfd2;
+  }
+
+  .personaCategory ul {
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section [data-sr] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

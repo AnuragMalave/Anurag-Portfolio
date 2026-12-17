@@ -1,0 +1,22 @@
+.row {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 80px;
+  margin-bottom: 32px;
+}
+
+.text {
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.3px;
+}
+
+@media (max-width: 1024px) {
+  .row {
+    display: flex;
+    justify-content: space-between;
+    gap: 0;
+  }
+}

@@ -1,0 +1,214 @@
+.section {
+  --hero-switch-duration: 1.4s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: calc(68px + clamp(40px, 5.5vh, 100px)) var(--px) clamp(40px, 5.5vh, 100px);
+  background: white;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 980px;
+}
+
+.heading {
+  font-size: clamp(2.5rem, 7.5vw, 6.25rem);
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+
+.line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.15em;
+  margin-bottom: -0.15em;
+}
+
+.lineInner {
+  display: block;
+  color: #030712;
+  will-change: transform;
+  transform: translateY(110%);
+  transition: transform 1.2s var(--ease-out);
+  transition-delay: var(--d, 0s);
+}
+
+.ready .lineInner {
+  transform: translateY(0);
+}
+
+.mutedLine {
+  color: #9ca3af;
+}
+
+.secondLine {
+  --d: 0.08s;
+}
+
+.thirdLine {
+  --d: 0.16s;
+  white-space: nowrap;
+}
+
+.lastLine {
+  --d: 0.24s;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.wordWindow {
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+.wordSizer {
+  display: block;
+  visibility: hidden;
+  white-space: nowrap;
+  user-select: none;
+  pointer-events: none;
+}
+
+.word {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  white-space: nowrap;
+}
+
+.wordExit {
+  animation: wordOut var(--hero-switch-duration) var(--ease-io) forwards;
+}
+
+.wordEnter {
+  animation: wordIn var(--hero-switch-duration) var(--ease-io) forwards;
+}
+
+.mediaFrame {
+  display: block;
+  position: relative;
+  width: 680px;
+  max-width: 100%;
+  aspect-ratio: 650 / 160.33;
+  overflow: hidden;
+  margin: clamp(16px, 2.2vh, 40px) 0;
+}
+
+.mediaWrap {
+  position: absolute;
+  inset: 0;
+  transform: translateY(100%);
+  transition: transform 1.3s var(--ease-out) 0.45s;
+}
+
+.ready .mediaWrap {
+  transform: translateY(0);
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+}
+
+.slideCurrent {
+  z-index: 1;
+}
+
+.slideEnter {
+  animation: slideIn var(--hero-switch-duration) var(--ease-io) forwards;
+}
+
+.slideExit {
+  animation: slideOut var(--hero-switch-duration) var(--ease-io) forwards;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.image.workflowImage {
+  object-position: center 20%;
+}
+
+.stats {
+  display: flex;
+  gap: 57px;
+  padding-top: clamp(16px, 3vh, 40px);
+  padding-bottom: clamp(16px, 3vh, 40px);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.3px;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 1.1s var(--ease-out) 1.1s, transform 1.1s var(--ease-out) 1.1s;
+}
+
+.ready .stats {
+  opacity: 1;
+  transform: none;
+}
+
+.statColumn {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.statLabel {
+  color: #6b7280;
+  white-space: nowrap;
+}
+
+.statValue {
+  color: #030712;
+}
+
+@keyframes wordIn {
+  from { transform: translateY(110%); }
+  to { transform: translateY(0); }
+}
+
+@keyframes wordOut {
+  from { transform: translateY(0); }
+  to { transform: translateY(-110%); }
+}
+
+@keyframes slideIn {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+@keyframes slideOut {
+  from { transform: translateY(0); }
+  to { transform: translateY(-30%); }
+}
+
+@media (min-width: 768px) {
+  .section {
+    --hero-switch-duration: 1s;
+    justify-content: center;
+    min-height: 100vh;
+  }
+}
+
+@media (max-width: 767px) {
+  .stats {
+    flex-direction: column;
+    gap: 16px;
+  }
+}

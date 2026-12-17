@@ -1,0 +1,508 @@
+.section {
+  padding: clamp(80px, 6vw, 100px) var(--px);
+  background: #fff;
+}
+
+.section:focus {
+  outline: none;
+}
+
+.section:focus-visible h2 {
+  outline: 2px solid #008c40;
+  outline-offset: 8px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1640px;
+  margin-inline: auto;
+}
+
+.sectionHeadline {
+  margin-top: clamp(32px, 2.6vw, 40px);
+  color: #141b27;
+  font-size: clamp(48px, 3.4vw, 56px);
+  font-weight: 580;
+  letter-spacing: -0.065em;
+  line-height: 1.05;
+}
+
+.sectionHeadline span {
+  display: block;
+}
+
+.mutedLine {
+  color: #9699a1;
+}
+
+.agentPanels {
+  display: grid;
+  gap: 24px;
+  margin-top: 36px;
+}
+
+.agentPanel {
+  --agent-accent: #4278cf;
+  --agent-line: #cddaf0;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: center;
+  gap: clamp(32px, 3vw, 48px);
+  padding: clamp(32px, 3vw, 48px);
+  border-radius: 24px;
+  background:
+    radial-gradient(ellipse at 18% 12%, #f7faff 0, transparent 62%),
+    radial-gradient(ellipse at 80% 90%, #dce7fa 0, transparent 65%),
+    #e8effb;
+}
+
+.agentPanel[data-agent="analysis"] {
+  --agent-accent: #8965c4;
+  --agent-line: #dccff0;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  background:
+    radial-gradient(ellipse at 82% 12%, #fbf8ff 0, transparent 62%),
+    radial-gradient(ellipse at 12% 90%, #e4daf7 0, transparent 65%),
+    #eeeaf8;
+}
+
+.agentPanel[data-agent="generation"] {
+  --agent-accent: #008c40;
+  --agent-line: #c3ddcc;
+  background:
+    radial-gradient(ellipse at 18% 12%, #f6fcf8 0, transparent 62%),
+    radial-gradient(ellipse at 80% 90%, #d9edde 0, transparent 65%),
+    #e5f2e9;
+}
+
+.agentContent {
+  display: grid;
+  grid-template-columns: 60px minmax(0, 1fr);
+  align-items: start;
+  gap: 22px;
+  min-width: 0;
+}
+
+.agentPanel[data-agent="analysis"] .agentContent {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.agentIcon {
+  display: flex;
+  width: 60px;
+  height: 60px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--agent-line);
+  border-radius: 16px;
+  background: linear-gradient(145deg, #fff, #ffffffa6);
+  color: var(--agent-accent);
+  box-shadow: 0 5px 12px color-mix(in srgb, var(--agent-accent) 12%, transparent);
+}
+
+.agentIcon svg {
+  width: 32px;
+  height: 32px;
+}
+
+.agentCopy {
+  min-width: 0;
+}
+
+.agentLabel {
+  color: var(--agent-accent);
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.045em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.agentCopy h3 {
+  margin-top: 10px;
+  color: #141b27;
+  font-size: clamp(30px, 2.2vw, 36px);
+  font-weight: 650;
+  letter-spacing: -0.055em;
+  line-height: 1.1;
+}
+
+.agentDescription {
+  max-width: 460px;
+  margin-top: 16px;
+  color: #4f5b6b;
+  font-size: clamp(16px, 1.05vw, 17px);
+  letter-spacing: -0.012em;
+  line-height: 1.6;
+}
+
+.humanCheckpoint {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--agent-line);
+}
+
+.checkpointIcon {
+  display: flex;
+  flex: 0 0 19px;
+  color: var(--agent-accent);
+}
+
+.checkpointIcon svg {
+  width: 19px;
+  height: 19px;
+}
+
+.humanCheckpoint p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  line-height: 1.5;
+}
+
+.humanCheckpoint p > span {
+  color: var(--agent-accent);
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.humanCheckpoint strong {
+  color: #4c5867;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.agentMockup {
+  min-width: 0;
+  margin: 0;
+}
+
+.agentPanel[data-agent="analysis"] .agentMockup {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.mockupStage {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  aspect-ratio: 1.55;
+}
+
+.mockupStage::before {
+  position: absolute;
+  z-index: -1;
+  right: 7%;
+  bottom: 5%;
+  left: 7%;
+  height: 50%;
+  border-radius: 50%;
+  background: var(--agent-accent);
+  opacity: 0.08;
+  filter: blur(28px);
+  content: "";
+}
+
+.screenshotCrop {
+  position: relative;
+  width: 100%;
+  aspect-ratio: var(--crop-ratio);
+  overflow: hidden;
+  background: #fff;
+}
+
+.sourceImage {
+  position: absolute;
+  display: block;
+  max-width: none;
+  width: var(--image-width);
+  height: auto;
+  top: var(--image-top);
+  left: var(--image-left);
+}
+
+.chatMainLayer,
+.analysisMainLayer,
+.generationMainLayer,
+.chatContextLayer,
+.analysisOutputLayer,
+.analysisProgressLayer,
+.generationStatusLayer,
+.copyCodeLayer,
+.confidenceLayer {
+  position: absolute;
+  overflow: hidden;
+  border: 1px solid #ffffffd9;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 10px 24px #20314b12, 0 3px 7px #20314b0a;
+}
+
+.chatContextLayer {
+  top: 0;
+  right: 1%;
+  width: 72%;
+  padding: 6px;
+  transform: rotate(1.5deg);
+  opacity: 0.92;
+}
+
+.chatMainLayer {
+  z-index: 1;
+  top: 20%;
+  left: 1%;
+  width: 94%;
+  padding: 10px;
+}
+
+.chatControls {
+  margin-top: 12px;
+  border-top: 1px solid #e8ecf1;
+}
+
+.analysisMainLayer {
+  top: 0;
+  left: 0;
+  width: 94%;
+  padding: 8px;
+}
+
+.analysisOutputLayer {
+  z-index: 1;
+  top: 59%;
+  right: 0;
+  width: 82%;
+  padding: 6px;
+}
+
+.analysisProgressLayer {
+  z-index: 2;
+  right: 2%;
+  bottom: 0;
+  width: 94%;
+  padding: 4px;
+  border-radius: 12px;
+}
+
+.generationMainLayer {
+  top: 3%;
+  left: 2%;
+  width: 92%;
+  padding: 8px;
+}
+
+.generationStatusLayer {
+  top: 0;
+  left: 5%;
+  width: 112px;
+  padding: 3px;
+  border-radius: 30px;
+}
+
+.copyCodeLayer {
+  top: 14%;
+  right: 0;
+  width: 118px;
+  padding: 7px;
+  border-radius: 10px;
+}
+
+.confidenceLayer {
+  right: 0;
+  bottom: 0;
+  width: 72%;
+  padding: 10px;
+}
+
+.mockupCaption {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  margin-top: 16px;
+  color: #6b7788;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.mockupCaption p {
+  max-width: 520px;
+  font-size: 12px;
+}
+
+.mockupCaption a {
+  color: #536475;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: #a9b5c0;
+  text-underline-offset: 4px;
+}
+
+.mockupCaption a:focus-visible {
+  outline: 2px solid var(--agent-accent);
+  outline-offset: 5px;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 1200px) {
+  .agentContent {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .agentIcon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .agentPanel,
+  .agentPanel[data-agent="analysis"] {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .agentContent {
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .agentPanel[data-agent="analysis"] .agentContent,
+  .agentPanel[data-agent="analysis"] .agentMockup {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .agentDescription {
+    max-width: 620px;
+  }
+
+  .agentMockup {
+    width: min(100%, 720px);
+    justify-self: center;
+  }
+}
+
+@media (max-width: 700px) {
+  .section {
+    padding-block: 72px 80px;
+  }
+
+  .sectionHeadline {
+    margin-top: 32px;
+    font-size: clamp(36px, 8.4vw, 48px);
+    line-height: 1.1;
+  }
+
+  .agentPanels {
+    gap: 24px;
+    margin-top: 32px;
+  }
+
+  .agentPanel {
+    gap: 28px;
+    padding: 28px 24px;
+    border-radius: 20px;
+  }
+
+  .agentContent {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .agentCopy h3 {
+    font-size: clamp(30px, 7.2vw, 36px);
+  }
+
+  .humanCheckpoint p > span {
+    font-size: 12px;
+  }
+
+  .mockupStage {
+    aspect-ratio: 1.05;
+  }
+
+  .screenshotCrop {
+    aspect-ratio: var(--mobile-crop-ratio);
+  }
+
+  .sourceImage {
+    width: var(--mobile-image-width);
+    top: var(--mobile-image-top);
+    left: var(--mobile-image-left);
+  }
+
+  .chatMainLayer {
+    top: 20%;
+    padding: 6px;
+  }
+
+  .chatControls {
+    margin-top: 8px;
+  }
+
+  .chatContextLayer {
+    width: 88%;
+    padding: 4px;
+  }
+
+  .analysisMainLayer,
+  .generationMainLayer {
+    width: 96%;
+    padding: 5px;
+  }
+
+  .analysisOutputLayer {
+    top: 57%;
+    width: 93%;
+    padding: 4px;
+  }
+
+  .analysisProgressLayer {
+    right: 0;
+    width: 100%;
+  }
+
+  .confidenceLayer {
+    width: 94%;
+    padding: 7px;
+  }
+
+  .generationStatusLayer {
+    width: 96px;
+  }
+
+  .copyCodeLayer {
+    top: 14%;
+    width: 100px;
+    padding: 5px;
+  }
+
+  .mockupCaption {
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section [data-sr] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

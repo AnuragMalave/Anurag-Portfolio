@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none">
+  <title>Schaeffler SW Extension</title>
+  <desc>Typographic project cover in sage green, with an abstract connected block motif.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse"><stop stop-color="#F7FAF7"/><stop offset="1" stop-color="#DCECE1"/></linearGradient>
+    <linearGradient id="block" x1="786" y1="230" x2="1110" y2="610" gradientUnits="userSpaceOnUse"><stop stop-color="#D2E9D9"/><stop offset="1" stop-color="#A6CFB5"/></linearGradient>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v800H0z"/>
+  <g stroke="#BBD5C4" opacity=".55"><circle cx="1070" cy="400" r="330"/><circle cx="1070" cy="400" r="245"/><path d="M728 0v800M0 680h1200"/></g>
+  <g stroke="#80B193" stroke-width="2"><rect x="832" y="244" width="152" height="152" rx="22" fill="url(#block)"/><rect x="976" y="444" width="152" height="152" rx="22" fill="#D5EADD"/><path d="M908 396v124h68"/><circle cx="908" cy="520" r="7" fill="#EDF5EF"/></g>
+  <text x="80" y="298" fill="#008C40" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" letter-spacing="-2">SCHAEFFLER</text>
+  <text x="80" y="413" fill="#14261C" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="600" letter-spacing="-4">SW Extension</text>
+  <path d="M82 452h66" stroke="#008C40" stroke-width="3"/>
+  <text x="80" y="504" fill="#5D7766" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="2">UX DESIGN</text>
+</svg>

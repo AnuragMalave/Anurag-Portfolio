@@ -1,0 +1,419 @@
+.section {
+  /* Interactive Prototype already supplies the 80–100px gap above this section. */
+  padding: 0 var(--px) clamp(80px, 6vw, 100px);
+  background: #fff;
+}
+
+.section:focus {
+  outline: none;
+}
+
+.section:focus-visible h2 {
+  outline: 2px solid #008c40;
+  outline-offset: 8px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1640px;
+  margin-inline: auto;
+}
+
+.sectionHeadline {
+  margin-top: clamp(32px, 2.6vw, 40px);
+  color: #141b27;
+  font-size: clamp(48px, 3.4vw, 56px);
+  font-weight: 580;
+  letter-spacing: -0.065em;
+  line-height: 1.05;
+}
+
+.sectionHeadline span {
+  display: block;
+}
+
+.mutedLine {
+  color: #9699a1;
+}
+
+.sectionIntro {
+  max-width: 1240px;
+  margin-top: 20px;
+  color: #5f6974;
+  font-size: clamp(16px, 1.05vw, 18px);
+  letter-spacing: -0.012em;
+  line-height: 1.6;
+}
+
+.metricsPanel {
+  margin-top: 36px;
+  padding: clamp(32px, 2.6vw, 40px);
+  border-radius: 20px;
+  background: radial-gradient(ellipse at 50% 10%, #f7fbf8, transparent 85%), #edf5ef;
+}
+
+.metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 2.2vw, 36px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.metric {
+  min-width: 0;
+}
+
+.metric + .metric {
+  padding-left: clamp(24px, 2.2vw, 36px);
+  border-left: 1px solid #d5e5da;
+}
+
+.metricTop {
+  display: flex;
+  min-height: 76px;
+  align-items: center;
+  gap: clamp(16px, 1.5vw, 24px);
+}
+
+.metricIcon {
+  display: inline-flex;
+  width: clamp(52px, 4.3vw, 64px);
+  height: clamp(52px, 4.3vw, 64px);
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #e2f3e7, #d9efdf);
+  color: #008c40;
+}
+
+.metricIcon svg {
+  width: 34px;
+  height: 34px;
+}
+
+.metricValue {
+  display: flex;
+  min-width: 0;
+  align-items: baseline;
+  gap: 10px;
+  color: #008c40;
+  font-size: clamp(64px, 4.6vw, 72px);
+  font-weight: 700;
+  letter-spacing: -0.065em;
+  line-height: 1;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.metricUnit {
+  font-size: clamp(28px, 2.5vw, 40px);
+  font-weight: 650;
+  letter-spacing: -0.055em;
+  white-space: nowrap;
+}
+
+.metricStatus {
+  margin-top: 14px;
+  color: #588169;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  line-height: 1.5;
+}
+
+.metric h3 {
+  margin-top: 10px;
+  color: #141b27;
+  font-size: clamp(20px, 1.5vw, 24px);
+  font-weight: 650;
+  letter-spacing: -0.04em;
+  line-height: 1.25;
+}
+
+.metricDescription {
+  max-width: 390px;
+  margin-top: 14px;
+  color: #64716a;
+  font-size: clamp(16px, 1.05vw, 18px);
+  letter-spacing: -0.012em;
+  line-height: 1.6;
+}
+
+.metricsNote {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid #d5e5da;
+  color: #5f7568;
+  font-size: 12px;
+  letter-spacing: -0.005em;
+  line-height: 1.6;
+}
+
+.engineerImpact {
+  display: grid;
+  grid-template-columns: 60px minmax(0, 1fr);
+  gap: clamp(24px, 2.5vw, 40px);
+  margin-top: 28px;
+  padding: clamp(32px, 2.6vw, 40px);
+  border: 1px solid #c7e3d0;
+  border-radius: 20px;
+  background: linear-gradient(120deg, #f0f7f2, #f9fcfa 58%, #f0f7f2);
+}
+
+.impactRail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.impactIcon {
+  display: inline-flex;
+  width: 60px;
+  height: 60px;
+  flex: 0 0 60px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #e2f3e7, #d9efdf);
+  color: #008c40;
+}
+
+.impactIcon svg {
+  width: 31px;
+  height: 31px;
+}
+
+.impactAccent {
+  width: 2px;
+  min-height: 40px;
+  flex: 1;
+  border-radius: 2px;
+  background: #008c40;
+}
+
+.impactCopy {
+  min-width: 0;
+}
+
+.impactCopy h3 {
+  padding-top: 4px;
+  color: #008c40;
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: 0.065em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.impactLead {
+  max-width: 1240px;
+  margin-top: 18px;
+  color: #202c25;
+  font-size: clamp(22px, 1.65vw, 26px);
+  letter-spacing: -0.025em;
+  line-height: 1.5;
+}
+
+.impactSupporting {
+  max-width: 1140px;
+  margin-top: 18px;
+  color: #637268;
+  font-size: clamp(17px, 1.25vw, 20px);
+  letter-spacing: -0.012em;
+  line-height: 1.6;
+}
+
+@media (max-width: 1250px) {
+  .metricsGrid {
+    gap: 24px;
+  }
+
+  .metric + .metric {
+    padding-left: 24px;
+  }
+
+  .metricTop {
+    gap: 14px;
+  }
+
+  .metricIcon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+  }
+
+  .metricIcon svg {
+    width: 29px;
+    height: 29px;
+  }
+
+  .metricValue {
+    font-size: 64px;
+  }
+
+  .metricUnit {
+    font-size: 30px;
+  }
+}
+
+@media (min-width: 701px) and (max-width: 1000px) {
+  .metricsPanel {
+    padding: 32px 28px;
+  }
+
+  .metricsGrid {
+    gap: 20px;
+  }
+
+  .metric + .metric {
+    padding-left: 20px;
+  }
+
+  .metricTop {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .metricValue {
+    gap: 8px;
+    font-size: 60px;
+  }
+
+  .metricUnit {
+    font-size: 28px;
+  }
+
+  .metricStatus {
+    min-height: 33px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 700px) {
+  .section {
+    padding-bottom: 80px;
+  }
+
+  .sectionHeadline {
+    margin-top: 32px;
+    font-size: clamp(36px, 8.4vw, 48px);
+    line-height: 1.1;
+  }
+
+  .metricsPanel {
+    margin-top: 32px;
+    padding: 28px 24px;
+    border-radius: 18px;
+  }
+
+  .metricsGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .metric + .metric {
+    padding-top: 24px;
+    padding-left: 0;
+    border-top: 1px solid #d5e5da;
+    border-left: 0;
+  }
+
+  .metricTop {
+    min-height: 64px;
+    gap: 20px;
+  }
+
+  .metricValue {
+    font-size: clamp(56px, 14vw, 64px);
+  }
+
+  .metricUnit {
+    font-size: clamp(28px, 7vw, 36px);
+  }
+
+  .metricStatus {
+    margin-top: 12px;
+    font-size: 12px;
+  }
+
+  .metric h3 {
+    font-size: 22px;
+  }
+
+  .metricDescription {
+    max-width: 100%;
+    margin-top: 12px;
+    font-size: 16px;
+  }
+
+  .metricsNote {
+    margin-top: 24px;
+  }
+
+  .engineerImpact {
+    grid-template-columns: 44px minmax(0, 1fr);
+    gap: 16px;
+    margin-top: 24px;
+    padding: 28px 24px;
+    border-radius: 18px;
+  }
+
+  .impactIcon {
+    width: 44px;
+    height: 44px;
+    flex-basis: 44px;
+    border-radius: 12px;
+  }
+
+  .impactIcon svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  .impactRail {
+    gap: 14px;
+  }
+
+  .impactCopy h3 {
+    padding-top: 0;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+  }
+
+  .impactLead {
+    margin-top: 16px;
+    font-size: clamp(20px, 5.3vw, 24px);
+  }
+
+  .impactSupporting {
+    margin-top: 16px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 420px) {
+  .engineerImpact {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .impactRail {
+    align-items: flex-start;
+  }
+
+  .impactAccent {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section [data-sr] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

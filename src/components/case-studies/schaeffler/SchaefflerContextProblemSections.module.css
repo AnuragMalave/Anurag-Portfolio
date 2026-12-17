@@ -1,0 +1,493 @@
+.section {
+  padding-inline: var(--px);
+  background: #fff;
+}
+
+.section:focus {
+  outline: none;
+}
+
+.section:focus-visible h2 {
+  outline: 2px solid #008c40;
+  outline-offset: 8px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1640px;
+  margin-inline: auto;
+}
+
+.contextSection {
+  padding-top: clamp(36px, 3vw, 52px);
+}
+
+.problemSection {
+  padding-top: clamp(80px, 6vw, 100px);
+}
+
+.challengeSection {
+  padding-block: clamp(80px, 6vw, 100px) 48px;
+}
+
+.sectionHeadline {
+  margin-top: clamp(40px, 3vw, 48px);
+  color: #141b27;
+  font-size: clamp(48px, 3.4vw, 56px);
+  font-weight: 580;
+  letter-spacing: -0.065em;
+  line-height: 1.05;
+}
+
+.sectionHeadline span {
+  display: block;
+}
+
+.mutedLine {
+  color: #9699a1;
+}
+
+.contextIntro {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(48px, 4vw, 64px);
+  margin-top: 32px;
+}
+
+.contextCopy {
+  min-width: 0;
+  max-width: 630px;
+}
+
+.contextCopy h3 {
+  margin-bottom: 22px;
+  color: #141b27;
+  font-size: clamp(24px, 1.8vw, 28px);
+  font-weight: 620;
+  letter-spacing: -0.045em;
+  line-height: 1.2;
+}
+
+.contextCopy p,
+.problemLead,
+.painDescription {
+  color: #5f6974;
+  font-size: clamp(16px, 1.05vw, 18px);
+  line-height: 1.6;
+  letter-spacing: -0.012em;
+}
+
+.contextCopy p + p {
+  margin-top: 16px;
+}
+
+.visualFrame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+.contextVisual {
+  background: radial-gradient(circle at 66% 25%, #f8fcf9, #e7f3ea 56%, #dcece1);
+}
+
+.processVisual {
+  background: radial-gradient(circle at 66% 22%, #f3faf5, #e0efe5 65%);
+}
+
+.knowledgeVisual {
+  background: radial-gradient(circle at 66% 22%, #f8f5fb, #ede8f5 65%);
+}
+
+.complianceVisual {
+  background: radial-gradient(circle at 66% 22%, #fbf8f2, #f4eee4 65%);
+}
+
+.visualImage {
+  display: block;
+  object-fit: contain;
+}
+
+.svgIllustration,
+.svgIllustration svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.mbdProcess {
+  margin-top: clamp(56px, 5vw, 72px);
+  padding: clamp(28px, 2.7vw, 40px);
+  border-radius: 18px;
+  background: #edf5ee;
+}
+
+.processSteps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(32px, 4vw, 56px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.processStep {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 16px;
+}
+
+.processIcon {
+  display: inline-flex;
+  width: 52px;
+  height: 52px;
+  flex: 0 0 52px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #dcebe0;
+  border-radius: 11px;
+  background: #fff;
+  color: #008c40;
+}
+
+.processIcon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.processText {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.processText strong {
+  color: #141b27;
+  font-size: clamp(16px, 1.1vw, 18px);
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.processText > span {
+  color: #627169;
+  font-size: clamp(13px, 0.9vw, 15px);
+  line-height: 1.35;
+}
+
+.processArrow {
+  position: absolute;
+  top: 20px;
+  right: calc(clamp(32px, 4vw, 56px) * -0.5);
+  width: 34px;
+  height: 12px;
+  color: #719c7e;
+  transform: translateX(50%);
+}
+
+.problemLead {
+  max-width: 930px;
+  margin-top: clamp(24px, 2vw, 32px);
+}
+
+.painPoints {
+  margin-top: clamp(44px, 4vw, 56px);
+  border-top: 1px solid #e6ebe7;
+}
+
+.painPoint {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(190px, 20vw, 250px);
+  align-items: center;
+  gap: clamp(36px, 5vw, 76px);
+  padding-block: clamp(30px, 3vw, 42px);
+  border-bottom: 1px solid #e6ebe7;
+}
+
+.painVisual {
+  min-width: 0;
+}
+
+.painContent {
+  min-width: 0;
+  max-width: 760px;
+}
+
+.painVisual .visualFrame {
+  border-radius: 14px;
+}
+
+.painLabel,
+.uxLabel,
+.challengeLabel {
+  color: #008c40;
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.11em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.painContent h3 {
+  margin-top: 10px;
+  color: #141b27;
+  font-size: clamp(23px, 1.8vw, 28px);
+  font-weight: 620;
+  letter-spacing: -0.045em;
+  line-height: 1.2;
+}
+
+.painDescription {
+  max-width: 700px;
+  margin-top: 14px;
+}
+
+.uxPerspective {
+  display: grid;
+  grid-template-columns: minmax(160px, 220px) minmax(0, 800px);
+  column-gap: clamp(36px, 4vw, 64px);
+  margin-top: clamp(48px, 5vw, 64px);
+}
+
+.uxPerspective > p:not(.uxLabel) {
+  grid-column: 2;
+  color: #303a45;
+  font-size: clamp(19px, 1.5vw, 22px);
+  letter-spacing: -0.025em;
+  line-height: 1.5;
+}
+
+.uxLabel {
+  padding-top: 7px;
+}
+
+.uxPerspective strong {
+  color: #141b27;
+  font-weight: 680;
+}
+
+.challengeBlock {
+  padding: clamp(36px, 4vw, 64px);
+  border-radius: 20px;
+  background: #f0f6f1;
+}
+
+.challengeBlock h2 {
+  max-width: 1120px;
+  margin-top: 22px;
+  color: #141b27;
+  font-size: clamp(36px, 2.8vw, 44px);
+  font-weight: 580;
+  letter-spacing: -0.055em;
+  line-height: 1.15;
+}
+
+.objectives {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(28px, 4vw, 64px);
+  margin-top: clamp(36px, 4vw, 56px);
+  padding-top: clamp(28px, 3vw, 40px);
+  border-top: 1px solid #c8ddce;
+}
+
+.objectiveIcon {
+  display: inline-flex;
+  width: 38px;
+  height: 38px;
+  align-items: center;
+  justify-content: center;
+  color: #008c40;
+}
+
+.objectiveIcon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.objective h3 {
+  margin-top: 14px;
+  color: #141b27;
+  font-size: clamp(19px, 1.4vw, 22px);
+  font-weight: 650;
+  letter-spacing: -0.035em;
+  line-height: 1.25;
+}
+
+.objective p {
+  margin-top: 8px;
+  color: #5b6b61;
+  font-size: clamp(15px, 1vw, 17px);
+  line-height: 1.5;
+}
+
+@media (max-width: 1000px) {
+  .processStep {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 900px) {
+  .contextIntro {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .contextCopy {
+    max-width: 720px;
+  }
+
+  .painPoint {
+    grid-template-columns: minmax(0, 1fr) clamp(180px, 27vw, 230px);
+    gap: 32px;
+  }
+}
+
+@media (max-width: 700px) {
+  .contextSection {
+    padding-top: 64px;
+  }
+
+  .problemSection,
+  .challengeSection {
+    padding-top: 72px;
+  }
+
+  .challengeSection {
+    padding-bottom: 28px;
+  }
+
+  .sectionHeadline {
+    margin-top: 40px;
+    font-size: clamp(36px, 8.4vw, 48px);
+    line-height: 1.1;
+  }
+
+  .contextIntro {
+    margin-top: 30px;
+  }
+
+  .contextCopy h3 {
+    font-size: 24px;
+  }
+
+  .visualFrame {
+    border-radius: 16px;
+  }
+
+  .mbdProcess {
+    margin-top: 56px;
+    padding: 24px 20px;
+    border-radius: 16px;
+  }
+
+  .processSteps {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+
+  .processStep {
+    align-items: center;
+    flex-direction: row;
+    gap: 14px;
+  }
+
+  .processArrow {
+    top: calc(100% + 10px);
+    right: auto;
+    left: 11px;
+    width: 28px;
+    transform: rotate(90deg);
+  }
+
+  .problemLead {
+    margin-top: 24px;
+  }
+
+  .painPoints {
+    margin-top: 40px;
+  }
+
+  .painPoint {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding-block: 28px;
+  }
+
+  .painContent h3 {
+    font-size: clamp(23px, 6.2vw, 27px);
+  }
+
+  .painVisual {
+    width: min(100%, 210px);
+  }
+
+  .uxPerspective {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 48px;
+  }
+
+  .uxLabel {
+    grid-row: auto;
+    padding-top: 0;
+  }
+
+  .uxPerspective > p:not(.uxLabel) {
+    grid-column: 1;
+  }
+
+  .uxPerspective > p:not(.uxLabel) {
+    font-size: 19px;
+  }
+
+  .challengeBlock {
+    padding: 32px 24px;
+    border-radius: 16px;
+  }
+
+  .challengeBlock h2 {
+    font-size: clamp(32px, 7.5vw, 40px);
+  }
+
+  .objectives {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-top: 32px;
+    padding-top: 28px;
+  }
+
+  .objective {
+    display: grid;
+    grid-template-columns: 38px 1fr;
+    column-gap: 14px;
+    align-items: start;
+  }
+
+  .objectiveIcon {
+    grid-row: span 2;
+  }
+
+  .objective h3 {
+    margin-top: 2px;
+  }
+
+  .objective p {
+    margin-top: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section [data-sr] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

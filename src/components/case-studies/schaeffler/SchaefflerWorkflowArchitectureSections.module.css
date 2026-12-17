@@ -1,0 +1,610 @@
+.section {
+  padding-inline: var(--px);
+  background: #fff;
+}
+
+.section:focus {
+  outline: none;
+}
+
+.section:focus-visible h2 {
+  outline: 2px solid #008c40;
+  outline-offset: 8px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1640px;
+  margin-inline: auto;
+}
+
+.workflowSection {
+  /* Key Insights already supplies the full 80–100px section gap. */
+  padding-top: 0;
+}
+
+.architectureSection {
+  padding-top: clamp(80px, 6vw, 100px);
+}
+
+.sectionHeadline {
+  margin-top: clamp(32px, 2.6vw, 40px);
+  color: #141b27;
+  font-size: clamp(48px, 3.4vw, 56px);
+  font-weight: 580;
+  letter-spacing: -0.065em;
+  line-height: 1.05;
+}
+
+.sectionHeadline span {
+  display: block;
+}
+
+.mutedLine {
+  color: #9699a1;
+}
+
+.sectionIntro {
+  max-width: 1120px;
+  margin-top: 20px;
+  color: #5f6974;
+  font-size: clamp(16px, 1.05vw, 18px);
+  letter-spacing: -0.012em;
+  line-height: 1.6;
+}
+
+.workflowComparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 2vw, 32px);
+  margin-top: 36px;
+}
+
+.workflowColumn {
+  --workflow-accent: #77808e;
+  --workflow-line: #dce0e5;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: clamp(28px, 2.6vw, 40px);
+  border-radius: 20px;
+  background: radial-gradient(ellipse at 20% 0, #fafafa, transparent 80%), #f0f1f2;
+}
+
+.workflowColumn[data-assisted="true"] {
+  --workflow-accent: #008c40;
+  --workflow-line: #c8dfd0;
+  background: radial-gradient(ellipse at 20% 0, #f3faf5, transparent 80%), #e7f2eb;
+}
+
+.eyebrow {
+  color: #707988;
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.065em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.workflowColumn[data-assisted="true"] .eyebrow {
+  color: #008c40;
+}
+
+.workflowHeader {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--workflow-line);
+}
+
+.workflowHeader h3 {
+  margin-top: 8px;
+  color: #141b27;
+  font-size: clamp(28px, 2.1vw, 32px);
+  font-weight: 650;
+  letter-spacing: -0.055em;
+  line-height: 1.15;
+}
+
+.workflowSteps {
+  display: grid;
+  flex: 1;
+  gap: 0;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.workflowStep {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stepBody {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(16px, 2vw, 28px);
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 20px;
+  border: 1px solid var(--workflow-line);
+  border-radius: 10px;
+  background: #ffffffed;
+  color: #202937;
+  font-size: clamp(15px, 1.05vw, 16px);
+  font-weight: 520;
+  letter-spacing: -0.025em;
+  line-height: 1.4;
+}
+
+.stepIcon {
+  display: flex;
+  color: var(--workflow-accent);
+}
+
+.stepIcon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.stepArrow {
+  display: block;
+  width: 16px;
+  height: 24px;
+  flex: 0 0 24px;
+  padding-block: 2px;
+  color: var(--workflow-accent);
+}
+
+.workflowTakeaway {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--workflow-line);
+  color: #9b542e;
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.055em;
+  line-height: 1.5;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.workflowColumn[data-assisted="true"] .workflowTakeaway {
+  color: #008c40;
+}
+
+.closingStatement {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 16px;
+  padding: 20px 24px;
+  border-radius: 14px;
+  background: linear-gradient(100deg, #edf6ef, #f5faf6 50%, #eaf5ed);
+}
+
+.closingStatement > span {
+  display: inline-flex;
+  flex: 0 0 25px;
+  color: #008c40;
+}
+
+.closingStatement svg {
+  width: 25px;
+  height: 25px;
+}
+
+.closingStatement p {
+  color: #141b27;
+  font-size: clamp(19px, 1.6vw, 24px);
+  font-weight: 580;
+  letter-spacing: -0.04em;
+  line-height: 1.3;
+}
+
+.architecture {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.9fr) minmax(0, 3fr) minmax(120px, 0.65fr);
+  align-items: center;
+  gap: clamp(24px, 2.4vw, 40px);
+  margin: 36px 0 0;
+  padding: clamp(32px, 2.6vw, 40px);
+  border-radius: 20px;
+  background: radial-gradient(ellipse at 50% 20%, #f9fcfa, transparent 90%), #f0f6f2;
+}
+
+.architectureIntro {
+  padding-right: 24px;
+  border-right: 1px solid #c7dbce;
+}
+
+.architectureIntro h3 {
+  color: #008c40;
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: 0.035em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.architectureIntro p {
+  margin-top: 20px;
+  color: #5f6974;
+  font-size: 15px;
+  letter-spacing: -0.012em;
+  line-height: 1.6;
+}
+
+.architectureTree {
+  --branch-gap: 16px;
+  min-width: 0;
+}
+
+.treeRoot,
+.treeLevel {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.treeLevel {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--branch-gap);
+}
+
+.treeItem {
+  position: relative;
+  min-width: 0;
+}
+
+.architectureNode {
+  display: flex;
+  min-width: 0;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border: 1px solid #d5e3db;
+  border-radius: 10px;
+  background: linear-gradient(#fff, #f9fcfa);
+  color: #202c25;
+  box-shadow: 0 3px 6px #254f3410;
+}
+
+.architectureNode[data-tone="active"] {
+  border-color: #99c9a9;
+  background: linear-gradient(110deg, #f1fbf4, #def0e3);
+}
+
+.architectureNode[data-tone="primary"] {
+  border-color: #008c40;
+  background: linear-gradient(110deg, #17a44f, #008c40);
+  color: #fff;
+}
+
+.nodeIcon {
+  display: flex;
+  flex: 0 0 20px;
+  color: #008c40;
+}
+
+.nodeIcon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.architectureNode[data-tone="primary"] .nodeIcon {
+  color: #fff;
+}
+
+.nodeText {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 3px;
+  text-align: left;
+}
+
+.nodeText strong {
+  font-size: clamp(13px, 0.9vw, 15px);
+  font-weight: 620;
+  letter-spacing: -0.025em;
+  line-height: 1.3;
+}
+
+.nodeText > span {
+  color: #6a7770;
+  font-size: 11px;
+  line-height: 1.3;
+}
+
+.rootNode {
+  width: min(100%, 250px);
+  margin-inline: auto;
+}
+
+.rootConnector {
+  width: 1px;
+  height: 16px;
+  margin-inline: auto;
+  background: #9baaa1;
+}
+
+.hierarchyConnector {
+  display: block;
+  width: 100%;
+  height: 28px;
+  color: #9baaa1;
+  stroke-width: 1;
+}
+
+.expandedBranch {
+  width: calc(300% + var(--branch-gap) + var(--branch-gap));
+  margin-left: calc(-100% - var(--branch-gap));
+}
+
+.selectionMark {
+  display: flex;
+  width: 17px;
+  height: 17px;
+  flex: 0 0 17px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #9ba6a0;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.selectionMark[data-selected="true"] {
+  border-color: #008c40;
+  background: #008c40;
+  color: #fff;
+}
+
+.selectionMark svg {
+  width: 15px;
+  height: 15px;
+}
+
+.selectionConnector {
+  display: block;
+  width: 100%;
+  height: 42px;
+  color: #008c40;
+}
+
+.verificationNode,
+.workspaceNode {
+  width: min(100%, 320px);
+  margin-inline: auto;
+}
+
+.workspaceNode {
+  width: min(100%, 340px);
+}
+
+.workflowConnector {
+  display: block;
+  width: 20px;
+  height: 22px;
+  margin-inline: auto;
+  color: #008c40;
+}
+
+.mobileSelection {
+  display: none;
+}
+
+.architectureLegend {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+  padding: 12px 0 12px 24px;
+  border-left: 1px solid #c7dbce;
+  color: #64716a;
+  font-size: 12px;
+  line-height: 1.4;
+  list-style: none;
+}
+
+.architectureLegend li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.architectureLegend li > span {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  border: 1px solid #a9b9af;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.architectureLegend [data-key="primary"] {
+  border-color: #008c40;
+  background: #008c40;
+}
+
+.architectureLegend [data-key="active"] {
+  border-color: #99c9a9;
+  background: #def0e3;
+}
+
+@media (max-width: 1200px) {
+  .architecture {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .architectureIntro {
+    display: grid;
+    grid-template-columns: minmax(150px, 0.6fr) minmax(0, 1.4fr);
+    align-items: center;
+    gap: 24px;
+    padding: 0 0 24px;
+    border-right: 0;
+    border-bottom: 1px solid #c7dbce;
+  }
+
+  .architectureIntro p {
+    max-width: 530px;
+    margin-top: 0;
+  }
+
+  .architectureTree {
+    width: min(100%, 820px);
+    margin-inline: auto;
+  }
+
+  .architectureLegend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px 24px;
+    padding: 24px 0 0;
+    border-top: 1px solid #c7dbce;
+    border-left: 0;
+  }
+}
+
+@media (min-width: 701px) and (max-width: 900px) {
+  .workflowColumn {
+    padding: 24px;
+  }
+
+  .stepBody {
+    min-height: 66px;
+    padding-inline: 14px;
+    gap: 14px;
+  }
+
+  .workflowTakeaway {
+    min-height: 54px;
+  }
+}
+
+@media (max-width: 700px) {
+  .architectureSection {
+    padding-top: 72px;
+  }
+
+  .sectionHeadline {
+    margin-top: 32px;
+    font-size: clamp(36px, 8.4vw, 48px);
+    line-height: 1.1;
+  }
+
+  .workflowComparison {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    margin-top: 32px;
+  }
+
+  .workflowColumn {
+    padding: 28px 24px;
+  }
+
+  .stepBody {
+    min-height: 56px;
+    padding-inline: 16px;
+    gap: 18px;
+  }
+
+  .closingStatement {
+    padding: 18px 20px;
+  }
+
+  .architecture {
+    gap: 24px;
+    margin-top: 32px;
+    padding: 28px 24px;
+  }
+
+  .architectureIntro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .architectureTree {
+    --branch-gap: 12px;
+  }
+
+  .treeLevel {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    margin: 18px 0 0 8px;
+    padding-left: 16px;
+    border-left: 1px solid #b8c8be;
+  }
+
+  .treeItem::before {
+    position: absolute;
+    top: 24px;
+    left: -17px;
+    width: 17px;
+    height: 1px;
+    background: #b8c8be;
+    content: "";
+  }
+
+  .rootNode,
+  .verificationNode,
+  .workspaceNode {
+    width: 100%;
+  }
+
+  .expandedBranch {
+    width: auto;
+    margin-left: 0;
+  }
+
+  .hierarchyConnector,
+  .selectionConnector {
+    display: none;
+  }
+
+  .architectureNode {
+    justify-content: flex-start;
+    gap: 10px;
+    min-height: 50px;
+  }
+
+  .nodeText strong {
+    font-size: 14px;
+  }
+
+  .requirementFlow {
+    margin: 20px 0 0 8px;
+    padding-top: 16px;
+    border-top: 1px solid #a4c8b1;
+  }
+
+  .mobileSelection {
+    display: block;
+    margin-bottom: 12px;
+    color: #008c40;
+    font-size: 12px;
+    font-weight: 550;
+    line-height: 1.5;
+  }
+
+  .architectureLegend {
+    justify-content: flex-start;
+    gap: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section [data-sr] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

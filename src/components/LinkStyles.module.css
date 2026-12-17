@@ -1,0 +1,26 @@
+.text {
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.3px;
+  text-decoration: none;
+}
+
+.plus {
+  display: inline-block;
+  transition: transform 0.3s var(--ease-out);
+}
+
+.link:hover .plus {
+  transform: rotate(90deg);
+}
+
+.backArrow {
+  display: inline-block;
+  transition: transform 0.3s var(--ease-out);
+}
+
+.link:hover .backArrow {
+  transform: translateX(-4px);
+}
