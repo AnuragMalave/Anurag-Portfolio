@@ -73,13 +73,9 @@
 }
 
 .brandName {
-  color: #008c40;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(25px, 2.25vw, 36px);
-  font-weight: 800;
-  letter-spacing: -0.05em;
-  line-height: 1;
-  text-transform: uppercase;
+  width: clamp(156px, 16vw, 250px);
+  max-width: 60%;
+  height: auto;
 }
 
 .brandDivider {
@@ -451,7 +447,7 @@
   }
 
   .brandName {
-    font-size: 24px;
+    width: 156px;
   }
 
   .brandDivider {

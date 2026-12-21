@@ -62,8 +62,13 @@ function Detail({
 function Hero() {
   return (
     <header className={styles.hero}>
-      <div>
-        <p className={styles.brand}><strong>Schaeffler</strong> AI MBD</p>
+      <div className={styles.heroCopy}>
+        <p className={styles.brand}>
+          <span className={styles.brandMark}>
+            <Image src="/assets/schaeffler-logo.svg" alt="Schaeffler" width={285} height={32} unoptimized />
+          </span>
+          <span>AI MBD</span>
+        </p>
         <h1 id="schaeffler-heading">When is a requirement <em>ready for code?</em></h1>
         <p className={styles.lead}>
           As a UX designer on Schaeffler’s AI MBD app, I replaced a lengthy form
@@ -74,15 +79,17 @@ function Hero() {
           <span>3 min read</span>
         </div>
       </div>
-      <Image
-        className={styles.cover}
-        src="/assets/schaeffler-mbd-mockup-4k.png"
-        alt="Schaeffler’s analysis screen on a tablet, with open questions above the code generation options."
-        width={4096}
-        height={4096}
-        sizes="(max-width: 850px) 100vw, (max-width: 1600px) 52vw, 840px"
-        priority
-      />
+      <div className={styles.tabletCrop}>
+        <Image
+          className={styles.cover}
+          src="/assets/schaeffler-mbd-tablet.webp"
+          alt="Tablet showing open questions in Schaeffler’s requirement analysis."
+          width={3840}
+          height={2532}
+          sizes="(max-width: 850px) min(125vw, 800px), min(73vw, 950px)"
+          priority
+        />
+      </div>
     </header>
   );
 }

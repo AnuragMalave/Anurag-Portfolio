@@ -37,7 +37,7 @@ export default function AboutMeSection() {
                 <p className="prose">
                   Hey, I&apos;m Anurag — a UX Designer with 3 years of experience designing enterprise products and AI-powered experiences. I&apos;ve worked on projects for global brands like Schaeffler and T-Mobile, turning complex requirements into intuitive digital experiences.
                   <br /><br />
-                  I&apos;m naturally curious, love solving problems, and have a habit of questioning everything. Fortunately, that&apos;s considered a skill in UX design.
+                  {/* I&apos;m naturally curious, love solving problems, and have a habit of questioning everything. Fortunately, that&apos;s considered a skill in UX design. */}
                 </p>
               </div>
               <div
@@ -46,14 +46,14 @@ export default function AboutMeSection() {
                 className={styles.services}
               >
                 <div className={styles.serviceColumn}>
-                  <span>Product design</span>
+                  <span>Enterprise Product Design</span>
                   <span>UX Architecture</span>
-                  <span>UI &amp; Design Systems</span>
+                  <span>Design Systems</span>
                 </div>
                 <div className={styles.serviceColumn}>
-                  <span>Website &amp; Platforms</span>
+                  <span>AI-powered Experiences</span>
+                  <span>Dashboards &amp; Data Products</span>
                   <span>Mobile Applications</span>
-                  <span>E-commerce</span>
                 </div>
               </div>
               <a

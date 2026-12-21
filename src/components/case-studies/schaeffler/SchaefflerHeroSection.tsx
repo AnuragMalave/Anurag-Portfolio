@@ -84,7 +84,7 @@ export default function SchaefflerHeroSection() {
         <div className={styles.columns}>
           <div className={styles.content}>
             <div className={styles.projectName} data-sr="true" data-sr-delay="0">
-              <span className={styles.brandName}>Schaeffler</span>
+              <Image className={styles.brandName} src="/assets/schaeffler-logo.svg" alt="Schaeffler" width={285} height={32} unoptimized />
               <span className={styles.brandDivider} aria-hidden="true" />
               <span className={styles.productName}>AI MBD</span>
             </div>

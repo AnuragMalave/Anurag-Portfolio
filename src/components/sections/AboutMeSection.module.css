@@ -60,19 +60,41 @@
   display: inline-flex;
   align-self: flex-start;
   align-items: center;
-  gap: 8px;
-  color: var(--ink);
-  font-size: 15px;
-  font-weight: 500;
-  line-height: 1.5;
+  gap: 18px;
+  min-height: 56px;
+  margin-top: 8px;
+  padding: 10px 12px 10px 24px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
   letter-spacing: -0.3px;
   text-decoration: none;
+  transition: background-color 180ms ease;
 }
 
-.resumeLink:hover,
+.resumeLink span {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 50%;
+  background: #fe6e0f;
+  color: var(--ink);
+  font-size: 19px;
+  line-height: 1;
+}
+
+.resumeLink:hover {
+  background: #34363b;
+}
+
 .resumeLink:focus-visible {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
 }
 
 @media (max-width: 767px) {
